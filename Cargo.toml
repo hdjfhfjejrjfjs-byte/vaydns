@@ -1,0 +1,30 @@
+[package]
+name = "vaydns"
+version = "0.2.0"
+edition = "2024"
+description = "Pure-Rust async DNS packet/stream transport over UDP, DoT, and DoH with KCP, Noise_NK, and smux v2"
+license = "ISC"
+
+[dependencies]
+async-trait = "0.1"
+bytes = "1"
+data-encoding = "2.6"
+h2 = "0.4"
+hex = "0.4"
+http = "1"
+http-body-util = "0.1"
+hyper = { version = "1", features = ["client", "http1", "http2"] }
+hyper-util = { version = "0.1", features = ["tokio"] }
+parking_lot = "0.12"
+rand = "0.8"
+sing = { git = "https://github.com/hdjfhfjejrjfjs-byte/sing.git", branch = "v5" }
+sing-mux = { git = "https://github.com/hdjfhfjejrjfjs-byte/sing-mux.git", branch = "v5" }
+snow = "0.9"
+thiserror = "2"
+tokio = { version = "1", features = ["full"] }
+tracing = "0.1"
+url = "2.5"
+x25519-dalek = { version = "2", features = ["static_secrets"] }
+
+[dev-dependencies]
+rcgen = { version = "0.13", default-features = false, features = ["crypto", "ring", "pem"] }

@@ -12,3 +12,6 @@ claude.md
 
 # Misc.
 temp/
+# Rust
+/target/
+Cargo.lock
